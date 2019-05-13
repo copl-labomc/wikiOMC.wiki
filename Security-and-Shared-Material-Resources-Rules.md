@@ -34,3 +34,9 @@
 * Use the reservation boards provided for this purpose.
 * Respect the other group’s members’ reservations.
 * Fill in the user notebook scrupulously.
+
+## Laboratory Manipulations: 
+* Make sure your glassware is clean, only use new syringes and needles.
+* When you are using needles, bend them in a 90º angle.
+* Make sure you have enough of each chemical or product you need.
+* Add some ice to isopropanol in the Dewar.
