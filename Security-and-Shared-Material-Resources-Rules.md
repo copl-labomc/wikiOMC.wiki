@@ -22,7 +22,7 @@
 * When you run out of product, you need to:
     * Prepare a new order and add a note of emptiness in the Quartzy inventory.
 
-## Waste
+## Waste:
 * Regarding the used solvants’ recycling bins, you need to:
 * Learn the proper procedures for waste disposal. Note that disposal costs of the red trash can for solid toxic waste are high, so it should not be used for regular waste, but safety first. Specifically, only the gloves used to handle cadmium-based nanosemiconductors or the Cd precursors, are to be thrown into the red trash can.
 * Bring the waste containers under the fume hood to pour the used liquids.
