@@ -12,7 +12,7 @@
 * Always keep the back as clear as possible for proper airflow evacuation.
 * Glassware that held volatile compounds should be left in the fume hood at least overnight after proper rinsing and/or cleaning, even if it ultimately goes into a trash can.
 
-## Shared Ressources:
+## Shared Resources:
 * We need to share the work space, thus wash the workbenches and the fume hood after using them, every day.
 * You always need to ask permission before borrowing glassware and fume hoods belonging to another group (gr. Allen and gr. Boudreau).
 * You should never put back a defective apparatus or articles, it’s really annoying; you need to notify the rest of the group by email and get it repaired or replaced.
