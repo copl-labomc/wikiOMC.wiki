@@ -33,3 +33,9 @@
 * Utilisez les tableaux de réservation prévus à cet effet.
 * Respectez les réservations des autres membres du groupe.
 * Remplissez scrupuleusement les cahiers d’utilisateur.
+
+## Manipulations en laboratoire : 
+* Assurez-vous que votre verrerie est propre, utilisez seulement des seringues et des aiguilles neuves.
+* Lorsque vous utilisez des aiguilles, pliez-les à un angle de 90º.
+* Assurez-vous d’avoir assez de chaque produit chimique dont vous avez besoin.
+* Ajoutez de la glace sèche à l’isopropanol dans le Dewar.
