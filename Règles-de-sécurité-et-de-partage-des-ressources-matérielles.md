@@ -39,3 +39,21 @@
 * Lorsque vous utilisez des aiguilles, pliez-les à un angle de 90º.
 * Assurez-vous d’avoir assez de chaque produit chimique dont vous avez besoin.
 * Ajoutez de la glace sèche à l’isopropanol dans le Dewar.
+
+## Gaz chimiques : 
+* Des fiches d'information sont placées sur les portes des laboratoires utilisant des gaz chimiques dangereux, prenez-en note.
+* Des détecteurs spécifiques à chaque gaz dangereux, utilisé dans les laboratoires, sont installés dans les laboratoires concernés.  Ceux-ci ont deux niveaux d'alarme différents.
+    * Premier niveau : lumière stroboscopique émise lorsque le niveau de concentration du gaz devient légèrement trop élevé, mais pas dangereux.  Si les détecteurs d'un laboratoire atteignent le premier niveau, les détecteurs dans les corridors vont aussi émettre une lumière stroboscopique.  Une alarme du premier niveau peut signaler une fuite de gaz qui pourrait mener au deuxième niveau, il faut rester alerte.  Il est donc conseillé de sortir du bâtiment.  Les actions à prendre sont :
+        * Fermer la source du gaz
+        * Aviser les autres membres du laboratoire
+        * Sortir du laboratoire
+        * Fermer la porte du laboratoire
+        * Appeler le #911 sur les téléphones rouges pour aviser le SSP
+        * Contacter le responsable du laboratoire 
+    * Deuxième niveau : lumière stroboscopique et avertissement sonore émis lorsque le niveau de concentration du gaz devient trop élevé.  Tous les laboratoires du pavillon sont avisés et évacués.
+Les actions à prendre sont :
+        * Sortir du laboratoire rapidement
+        * Fermer la porte du laboratoire
+        * Sortir du bâtiment rapidement
+        * Appeler le #911 sur les téléphones rouges pour aviser le SSP
+        * Contacter le responsable du laboratoire 
