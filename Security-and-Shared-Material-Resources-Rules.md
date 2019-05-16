@@ -40,3 +40,21 @@
 * When you are using needles, bend them in a 90º angle.
 * Make sure you have enough of each chemical or product you need.
 * Add some ice to isopropanol in the Dewar.
+
+## Chemical gas:
+* Take note of the informative sheets placed on the doors of the laboratories using dangerous chemical gases
+* Detectors specific to each gas used in the laboratory are installed to the concerned laboratories.  The detectors have two different alarm levels.
+    * First level : stroboscopic light is emitted when the concentration level of the gas becomes slightly elevated, but still remain not dangerous.  If the first level of a detector in the laboratory is activated, the other detectors in the corridor will also emit stroboscopic light.  A first level alarm may signal a gas leak that could lead to a second level alarm, so stay vigilant.  It is thus recommended to exit the building.  The actions required are : 
+        * Close the gas source
+        * Inform the other members in the laboratory
+        * Exit the laboratory
+        * Close the laboratory's door
+        * Call the #911 on the red phones to inform the SSP
+        * Contact the person in charge of the laboratory
+    * Second level : stroboscopic light and a sound warning are emitted when the concentration level of the gas becomes too elevated.  All the laboratories in the building will be notified and evacuated.  
+The actions required are : 
+        * Exit the laboratory quickly
+        * Close the laboratory's door
+        * Exit the building quickly
+        * Call the #911 on the red phones to inform the SSP
+        * Contact the person in charge of the laboratory
