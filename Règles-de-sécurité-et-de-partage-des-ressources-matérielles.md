@@ -1,11 +1,15 @@
 # Laboratoires de synthèse et de caractérisation
 
 ## Règles de sécurité générales :
-* Toujours porter des gants, un sarrau et des lunettes de sécurité, ainsi que des pantalons longs, des bas et des souliers solides fermés. Au contraire, évitez de porter les gants et des sarraus à l’extérieur du laboratoire (sauf si vous avez une permission engendrée par une situation exceptionnelle pour votre sécurité personnelle), retirez-les pour éviter de toucher aux portes qui sont utilisées sans équipement protecteur.
+* Tous ceux travaillant dans le laboratoire avec des produits chimiques doivent compléter sa formation de sécurité SIMDUT.
+* En tout temps, porter des gants, un sarrau et des lunettes de sécurité, ainsi que des pantalons longs, des bas et des souliers solides fermés. Au contraire, évitez de porter les gants et des sarraus à l’extérieur du laboratoire (sauf si vous avez une permission engendrée par une situation exceptionnelle pour votre sécurité personnelle), retirez-les pour éviter de toucher aux portes qui sont utilisées sans équipement protecteur.
+* Porter des souliers ouverts, des talons hauts, des jupes et des pantalons courts sont interdits.
+* Les cheveux longs doivent être attachés.
 * Vous devez laver vos mains en quittant le laboratoire.
 * Vous ne pouvez apporter aucune nourriture ou boisson dans les laboratoires.
 * Vous ne devez jamais conserver des produits dans les tiroirs, dans les hottes ou sur les paillasses. Cherchez l’espace de rangement désigné par le numéro CAS dans l’inventaire Quartzy.
 * Le rangement temporaire de solvant ou d’échantillons, dans des bouteilles appropriées, est seulement permis lorsque l’étiquetage respecte le format suivant « VosInitiales-AAMMJJ » et le nom du produit chimique + le numéro CAS ou faites référence au numéro de votre cahier de laboratoire + la page.  Cette procédure sera améliorée dans le futur proche pour mettre en place les nouveaux standards SIMDUT.
+* Avant de manipuler un nouveau produit chimique, consulter la feuille informative sur la sécurité matérielle, contenant des éléments essentiels pour la manipulation et l’entreposage du produit et une trousse de premiers soins en cas d’exposition ou de déversement.
 
 ## Hotte : 
 * Toujours maintenir l’arrière aussi libre que possible pour assurer l’évacuation correcte du flux d’air.
