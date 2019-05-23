@@ -2,11 +2,15 @@
 
 
 ## General Security Rules:
-* Always wear gloves, a lab coat and protective eyewear, as well as long pants, socks and closed sturdy shoes. On the contrary, avoid gloves and lab coats outside the lab (unless warranted by an exceptional situation for your own safety), take them off to avoid touching doors also used without protective gear.
+* Anyone working in the laboratory with chemical products must first complete the WHMIS safety training
+* At all times in the laboratory, wear gloves, a lab coat and protective eyewear, as well as long pants, socks and closed sturdy shoes. On the contrary, avoid gloves and lab coats outside the lab (unless warranted by an exceptional situation for your own safety), take them off to avoid touching doors also used without protective gear.
+* Wearing open shoes, high heels, skirts and short pants are prohibited.
+* Long hair should always be tied up.
 * Wash your hands as you leave the laboratory.
 * Do not bring in any food or beverage inside the laboratory.
 * Never store products in the drawers, fume hoods or on the workbenches. Check the designated storage space by CAS number in the Quartzy inventory.
 * Temporary storage in appropriate bottles of solvents or samples is only allowed with proper labelling following the format « YourInitials-AAMMJJ » and the chemical product name+CAS number or sample reference to your lab book number+page. This procedure will be upgraded in the near future to implement the new SIMDUT standards.
+* Before handling a new chemical product, consult the material safety data sheet, which contains essential elements for safe handling and storing, and a first aid kit in case of exposure or spillage.
 
 ## Fume hood:
 * Always keep the back as clear as possible for proper airflow evacuation.
