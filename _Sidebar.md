@@ -5,7 +5,14 @@
 - Optics
     - _Here will eventually be Arthur's page(s) on the basics of time-resolved PL_
 - Chemistry & Materials
-    - [Chemistry Laboratory Techniques](https://github.com/copl-labomc/WikiOMC/wiki/Chemistry-Laboratory-Techniques)
-    - [Optical Fiber Drawing Techniques](https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fiber-Drawing-Techniques)
+    - [Chemistry Lab Techniques](https://github.com/copl-labomc/WikiOMC/wiki/Chemistry-Laboratory-Techniques)
+    - [Fiber Drawing Techniques](https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fiber-Drawing-Techniques)
 - Electronics & Processing
     - _Here will eventually be Charles' pages on balanced detection & processing pitfalls_
+- Scientific Writing
+    - _Modus Operandi_
+    - [Allen Edition Guide]
+- `$\Phi$` Grad Studies @ULaval
+- Computing Wisdom
+    - [Git help ressources]
+    - [Markdown & reStructuredText] _The latter should render LaTeX as well, to look up_
