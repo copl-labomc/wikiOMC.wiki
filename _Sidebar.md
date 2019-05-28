@@ -10,9 +10,10 @@
 - Electronics & Processing
     - _Here will eventually be Charles' pages on balanced detection & processing pitfalls_
 - Scientific Writing
-    - _Modus Operandi_
+    - [_Modus Operandi_]
     - [Allen Edition Guide]
 - `$\Phi$` Grad Studies @ULaval
 - Computing Wisdom
     - [Git help ressources]
     - [Markdown & reStructuredText] _The latter should render LaTeX as well, to look up_
+    - [Misc]
