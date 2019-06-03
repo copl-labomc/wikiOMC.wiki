@@ -15,5 +15,5 @@
 - `$\Phi$` Grad Studies @ULaval
 - Computing Wisdom
     - [Git help ressources]
-    - [Markdown & reStructuredText] _The latter should render LaTeX as well, to look up_
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Markup-Cheatsheet">Web Markup Cheatsheet</a>
     - [Misc]
