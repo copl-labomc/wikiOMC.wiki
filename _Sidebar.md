@@ -14,6 +14,6 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Allen-Edition-Guide">Allen Edition Guide</a>
 - `$\Phi$` Grad Studies @ULaval
 - Computing Wisdom
-    - [Git help ressources]
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Git-&-Github">Git & Github</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Markup-Cheatsheet">Web Markup Cheatsheet</a>
     - [Misc]
