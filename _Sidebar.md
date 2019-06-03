@@ -1,7 +1,7 @@
 - Laboratory Safety
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Guide-de-s%C3%A9curit%C3%A9-en-laboratoire">Guide de sécurité en laboratoire</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/R%C3%A8gles-de-s%C3%A9curit%C3%A9-et-de-partage-des-ressources-mat%C3%A9rielles">Règles de sécurité et de partage des ressources matérielles</a>
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Security-and-Shared-Material-Resources-Rules">[Security and Shared Material Resources Rules</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Security-and-Shared-Material-Resources-Rules">Security and Shared Material Resources Rules</a>
 - Optics
     - *Here will eventually be Arthur's page(s) on the basics of time-resolved PL*
 - Chemistry & Materials
@@ -10,7 +10,7 @@
 - Electronics & Processing
     - *Here will eventually be Charles' pages on balanced detection & processing pitfalls*
 - Scientific Writing
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus_Operandi">*Modus Operandi*</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">*Modus Operandi*</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Allen-Edition-Guide">Allen Edition Guide</a>
 - `$\Phi$` Grad Studies @ULaval
 - Computing Wisdom
