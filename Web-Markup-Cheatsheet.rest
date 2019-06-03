@@ -11,6 +11,9 @@ Your Internet browser interpret the ``Hyper Text Markup Language``, more known a
 
 - <a href="http://docutils.sourceforge.net/docs/user/rst/quickref.html">http://docutils.sourceforge.net/docs/user/rst/quickref.html</a> for a quick reference
 
+> Markdown
+
+<a href="https://guides.github.com/features/mastering-markdown/">https://guides.github.com/features/mastering-markdown/</a> the Github guide on ``Markdown`` thus following GFM and its companion about proper <a href="https://guides.github.com/features/wikis/">project documentation</a>
 
 > HTML & Web Development
 
