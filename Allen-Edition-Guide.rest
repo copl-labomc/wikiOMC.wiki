@@ -1,11 +1,11 @@
-**Voici les éléments de mise en forme à respecter exhaustivement avant de m’envoyer un document dit en phase finale vers la soumission. (Il y a quelques éléments de contenu entremêlés pour l’instant en attendant la création de la page “Modus Operandi”.) Il va de soi que les consignes de la maison d’édition ou de l’université assurant la publication de votre document doivent aussi être respectées; en cas de contradiction, ce sont leurs règles qui l’emportent. Ces efforts de rigueur se traduiront par une diminution du temps de révision de votre texte, tout le monde y gagne!**
+Voici les éléments de mise en forme à respecter exhaustivement avant de m’envoyer un document dit en phase finale vers la soumission. (Il y a quelques éléments de contenu entremêlés pour l’instant en attendant la création de la page *Modus Operandi*.) Il va de soi que les consignes de la maison d’édition ou de l’université assurant la publication de votre document doivent aussi être respectées; en cas de contradiction, ce sont leurs règles qui l’emportent. Ces efforts de rigueur se traduiront par une diminution du temps de révision de votre texte, tout le monde y gagne!
 
-Mettre votre affiliation d’auteur à notre laboratoire exactement ainsi:
-Centre d’Optique, Photonique et Laser (COPL), Département de Physique, de Génie Physique et d’Optique, Université Laval, Québec G1V 0A6, Canada
-(Pour quelques co-auteurs plus fréquents - À CONFIRMER AVEC EUX À CHAQUE FOIS!:
-Département de physique, de génie physique et d’optique et Centre de recherché sur le cancer, Université Laval, Québec G1V 0A6, Canada
-Centre de recherche du CHU de Québec – Université Laval, CHU de Québec, Québec G1R 2J6, Canada
-Chaire d’excellence en recherche du Canada (CERC) sur l’innovation en photonique et Centre d’Optique, Photonique et Laser (COPL), Université Laval, Québec G1V 0A6, Canada)
+- Mettre votre affiliation d’auteur à notre laboratoire exactement ainsi:
+    - Centre d’Optique, Photonique et Laser (COPL), Département de Physique, de Génie Physique et d’Optique, Université Laval, Québec G1V 0A6, Canada
+- Pour quelques co-auteurs plus fréquents - *À CONFIRMER AVEC EUX À CHAQUE FOIS SVP!*
+    - Département de physique, de génie physique et d’optique et Centre de recherche sur le cancer, Université Laval, Québec G1V 0A6, Canada
+    - Centre de recherche du CHU de Québec – Université Laval, CHU de Québec, Québec G1R 2J6, Canada
+    - Chaire d’excellence en recherche du Canada (CERC) sur l’innovation en photonique et Centre d’Optique, Photonique et Laser (COPL), Université Laval, Québec G1V 0A6, Canada
 
 Présenter une analyse aussi quantitative et/ou statistique que possible. Surveiller la notation des incertitudes et chiffres significatifs qui en découlent et présenter en barres d'erreur dans les graphiques lorsqu'approprié. Les règles du vocabulaire international de métrologie (VIM) <https://www.bipm.org/fr/publications/guides/vim.html> et du Guide pour l'expression de l'incertitude de mesure (GUM) <https://www.bipm.org/fr/publications/guides/gum.html> doivent être appliquées bien sûr.
 
