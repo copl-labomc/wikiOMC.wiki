@@ -13,7 +13,9 @@ Your Internet browser interpret the ``Hyper Text Markup Language``, more known a
 
 > Markdown
 
-<a href="https://guides.github.com/features/mastering-markdown/">https://guides.github.com/features/mastering-markdown/</a> the Github guide on ``Markdown`` thus following GFM and its companion about proper <a href="https://guides.github.com/features/wikis/">project documentation</a>
+- <a href="https://guides.github.com/features/mastering-markdown/">https://guides.github.com/features/mastering-markdown/</a> the Github guide on ``Markdown`` thus following GFM and its companion about proper <a href="https://guides.github.com/features/wikis/">project documentation</a>
+- <a href=""></a>main GFM documentation
+- <a href="https://commonmark.org/help/">https://commonmark.org/help/</a>cheatsheet and tutorial for the <a href="https://spec.commonmark.org/0.29/">CommonMark specification</a> on which GFM is based
 
 > HTML & Web Development
 
