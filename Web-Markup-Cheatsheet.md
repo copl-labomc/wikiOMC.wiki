@@ -24,8 +24,7 @@ Your Internet browser interpret the ``Hyper Text Markup Language``, more known a
 - <a href="https://www.w3schools.com/">https://www.w3schools.com/</a> a convivial and popular site to learn Web development, though a bit heavy on advertising
 - <a href="https://movethewebforward.org/">https://movethewebforward.org/</a> for more advanced Web development
 
-
-*Note for Claudine: send this to the eventual Misc page or website generation on its own?
+<!--Note for Claudine: send this to the eventual Misc page or website generation on its own?
 > Documentation Generator
 - link to Sphinx
 - <a href="https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension">https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension</a> a reStructuredText & Sphinx cheatsheet
@@ -40,4 +39,4 @@ Your Internet browser interpret the ``Hyper Text Markup Language``, more known a
 > Web Content Management Systems (WCMS), the easiest way to go
 liki that wiki I guess, and the wiki way in general :)
 "MonPortail" @ ULaval en est probablement un aussi pour les pages de cours entre autres
-TYPO3 autrefois, but eurk. Drupal? Wix?
+TYPO3 autrefois, but eurk. Drupal? Wix?—->
