@@ -31,8 +31,8 @@ Your Internet browser interpret the ``Hyper Text Markup Language``, more known a
 
 > Static Site Generators (SSG)
 ...Jekyll but LaTeX support is a concern:...
-- Typora
-- <a href="http://hackage.haskell.org/package/blatex">http://hackage.haskell.org/package/blatex</a>*
+- <a href=https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages>https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages</a>
+- <a href="http://hackage.haskell.org/package/blatex">http://hackage.haskell.org/package/blatex</a>
 
 **see nice examples from Simon Verret, Antoine Allard, Jean-Michel Ménard**
 
