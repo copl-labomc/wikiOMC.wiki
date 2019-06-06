@@ -12,8 +12,11 @@
 - Scientific Writing
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">*Modus Operandi*</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Allen-Edition-Guide">Allen Edition Guide</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Reference-Management">Reference Management</a>
+    - *Research methodology @department: start from PHY-3003&2002/GPH-2006 docs+ work with the colleagues*
 - `$\Phi$` Grad Studies @ULaval
 - Computing Wisdom
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Git-&-Github">Git & Github</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Markup-Cheatsheet">Web Markup Cheatsheet</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Python-Resources">Python Resources</a>
     - [Misc]
