@@ -30,11 +30,11 @@ Your Internet browser interpret the ``Hyper Text Markup Language``, more known a
 - <a href="https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension">https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension</a> a reStructuredText & Sphinx cheatsheet
 
 > Static Site Generators (SSG)
-...Jekyll but LaTeX support is a concern:...
+...Sphinx or Jekyll so far, but LaTeX support is a concern for the latter:...
 - <a href=https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages>https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages</a>
 - <a href="http://hackage.haskell.org/package/blatex">http://hackage.haskell.org/package/blatex</a>
 
-**see nice examples from Simon Verret, Antoine Allard, Jean-Michel Ménard**
+**see nice examples from Simon Verret, Antoine Allard, Jean-Michel Ménard, Oleksandr Voznyy(inspiration for content too here)**
 
 > Web Content Management Systems (WCMS), the easiest way to go
 liki that wiki I guess, and the wiki way in general :)
