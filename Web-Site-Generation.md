@@ -9,8 +9,8 @@
 
 **see nice examples from Simon Verret, Antoine Allard, Jean-Michel Ménard, Daniel Côté (dcclab), Oleksandr Voznyy(great inspiration for content too here), https://neurophotonics.ca**
 
-## Web Content Management Systems (WCMS), the easiest way to go like that wiki I guess, and the wiki way in general :) "MonPortail" @ ULaval en est probablement un aussi pour les pages de cours entre autres
-TYPO3 autrefois, but eurk. Drupal? Wix?
+## Web Content Management Systems (WCMS)
+the easiest way to go like that wiki I guess, and the wiki way in general :) "MonPortail" @ ULaval en est probablement un aussi pour les pages de cours entre autres TYPO3 autrefois, but eurk. Drupal? Wix?
 
 ## Online book publishing
 ePub3 format
