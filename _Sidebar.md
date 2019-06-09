@@ -9,7 +9,7 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fiber-Drawing-Methods">Fiber Drawing Methods</a>
 - Optics of Condensed Matter (OMC)
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Light-Matter-Interaction">Light-Matter Interaction</a>
-    - *Here will eventually be Arthur's page(s) on the basics of time-resolved PL*
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/PL-emission-and-QY-of-quantum-dots">PL emission and QY </a>*Here will eventually be Arthur's page(s) on the basics of time-resolved PL*
 - Optics
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fibres">Optical Fibres</a>
 - Electronics & Processing
