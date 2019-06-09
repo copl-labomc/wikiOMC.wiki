@@ -18,9 +18,10 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Word-Processing">Word Processing</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Reference-Management">Reference Management</a>
     - *Research methodology @department: start from PHY-3003&2002/GPH-2006 docs+ work with the colleagues*
-- `$\Phi$` Grad Studies @ULaval
+- `$\Phi$` Grad Studies @ ULaval
 - Computing Wisdom
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Git-&-Github">Git & Github</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Markup-Cheatsheet">Web Markup Cheatsheet</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Python-Resources">Python Resources</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Site-Generation">Web Site Generation</a>
     - [Misc]
