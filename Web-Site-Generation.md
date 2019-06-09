@@ -1,0 +1,19 @@
+## Documentation Generator
+- link to Sphinx
+- <a href="https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension">https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension</a> a reStructuredText & Sphinx cheatsheet
+
+## Static Site Generators (SSG)
+...Sphinx or Jekyll so far, but LaTeX support is a concern for the latter:...
+- <a href=https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages>https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages</a>
+- <a href="http://hackage.haskell.org/package/blatex">http://hackage.haskell.org/package/blatex</a>
+
+**see nice examples from Simon Verret, Antoine Allard, Jean-Michel Ménard, Daniel Côté (dcclab), Oleksandr Voznyy(great inspiration for content too here), https://neurophotonics.ca**
+
+## Web Content Management Systems (WCMS), the easiest way to go like that wiki I guess, and the wiki way in general :) "MonPortail" @ ULaval en est probablement un aussi pour les pages de cours entre autres
+TYPO3 autrefois, but eurk. Drupal? Wix?
+
+## Online book publishing
+ePub3 format
+
+## Standards
+W3C, MDN web docs (formerly mozilla developper network)
