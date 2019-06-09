@@ -1,4 +1,7 @@
-That will be a hell of a page!
+
+
+
+That will be a hell of a page! Might get too big, maybe split & link onto another page for luminescence.
 
 Concept, start with light-matter interaction as a context (stimulated emission & scattering are gonna be fun...)
 Transition as metrology challenge to measure absolute light intensity(where the latter is common vocabulary to watch)
