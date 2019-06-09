@@ -5,8 +5,8 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Shopping">Shopping</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/QD-&-NC-suppliers"> QD & NC suppliers</a>
 - Materials & Chemistry
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Chemistry-Laboratory-Techniques">Chemistry Lab Techniques</a>
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fiber-Drawing-Techniques">Fiber Drawing Techniques</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Chemistry-Laboratory-Techniques">Chemistry Lab Methods</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fiber-Drawing-Techniques">Fiber Drawing Methods</a>
 - Optics of Condensed Matter (OMC)
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Light-Matter-Interaction">Light-Matter Interaction</a>
     - *Here will eventually be Arthur's page(s) on the basics of time-resolved PL*
