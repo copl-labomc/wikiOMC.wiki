@@ -93,3 +93,11 @@ The plastic disposable pipette tips should be placed in the red bin if they have
 The pipette bulbs used for the styrene should be left under the fume hood to let the chemicals evaporate, then discarded in the regular bin.
 Any glassware should be rinsed with hexane, then acetone and left under the fume hood to dry.  If the glassware is not disposable, it needs to be washed with soap and water, left to dry near the sink and then placed back on the shelves.  If the glassware is disposable, it needs to be placed in the glass bin. 
 The gloves should be thrown away in the regular bin, unless they have come into contact with the quantum dot solution, then they should be placed in the red bin.
+
+
+#How to remove a preform from a test tube after polymerization:
+
+After the preforms have polymerized for 48h, turn the oven off and let the preforms cool down in the oven.  Ensure the oven door is closed until they reach room temperature, to prevent the glass test tubes from braking because of the thermal shock.  If the main oven is still used for polymerizing other preforms, remove the mineral oil filled beaker containing the preforms from the oven carefully using gloves and place it in the secondary oven.  Decrease the temperature over the course of the day to cool the preforms down to room temperature. 
+
+Take the test tubes out of the oil and set them on the test tube rack to be cleaned.  Using isopropanol, clean the test tubes.  Roll the preform in two sheets of brown paper.  Use the handle of the screwdriver to carefully break the top of the test tube.  Afterwards, remove the remaining glass off the preform.  Use the tweezers if necessary.  Wash the preform with soap and water, then wash it with isopropanol and dry it off with a lint-free tissue.  Do not use any other solvent (i.e. hexane, acetone or ethanol), as they will dissolve the preform. 
+
