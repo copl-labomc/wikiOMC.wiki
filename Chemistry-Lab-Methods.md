@@ -95,7 +95,7 @@ Any glassware should be rinsed with hexane, then acetone and left under the fume
 The gloves should be thrown away in the regular bin, unless they have come into contact with the quantum dot solution, then they should be placed in the red bin.
 
 
-#How to Remove a Preform From a Test Tube After Polymerization:
+# How to Remove a Preform From a Test Tube After Polymerization:
 
 After the preforms have polymerized for 48h, turn the oven off and let the preforms cool down in the oven.  Ensure the oven door is closed until they reach room temperature, to prevent the glass test tubes from braking because of the thermal shock.  If the main oven is still used for polymerizing other preforms, remove the mineral oil filled beaker containing the preforms from the oven carefully using gloves and place it in the secondary oven.  Decrease the temperature over the course of the day to cool the preforms down to room temperature. 
 
