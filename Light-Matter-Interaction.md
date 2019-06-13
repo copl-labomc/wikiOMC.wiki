@@ -9,10 +9,9 @@ section on Scattering vs size of particle: Rayleigh for smallest particles (scat
 That will be a hell of a page! Might get too big, maybe split & link onto another page for luminescence and yet another for metrology and its vocabulary: spectroscopy/interferometry, imaging (micro-meso-macrosopy), dynamics (time-resolved techniques), radiometry (briefly pitch photometry): never underestimate direct detection of total light, get into photodetectors/sensors of all kinds. Guess I should talk about sources too: experiment always = source->sample->detector (sun-planet-our eyes as an example) fundamentally never complicated, but adds tons and tons of things in it: polarization, filters (both to change irradiance parameter and select colors), gratings, etc.
 
 Concept, start with light-matter interaction as a context (stimulated emission & scattering are gonna be fun...)
-Transition as metrology challenge to measure absolute light intensity(where the latter is common vocabulary to watch)
-IUPAC & CIE vocabulary & metrology
-Main resources: rigorous Valeur with illustrated Lakowickz(sp?) to help
+Transition as metrology challenge to measure absolute light intensity (where the latter is common vocabulary to watch) vs current for example, then IUPAC & SI radiometry: https://en.wikipedia.org/wiki/Radiometry + CIE vocabulary & metrology
 
+Main resources: rigorous Valeur with illustrated Lakowickz(sp?) to help
 
 - https://www.leica-microsystems.com/science-lab/basic-principles-of-luminescence/
 - https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Spectroscopy/Electronic_Spectroscopy/Electronic_Spectroscopy_Basics/The_Beer-Lambert_Law
