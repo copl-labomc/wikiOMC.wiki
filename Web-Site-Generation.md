@@ -10,7 +10,7 @@
 **see nice examples from Simon Verret, Antoine Allard, Jean-Michel Ménard, Daniel Côté (dcclab), Oleksandr Voznyy(great inspiration for content too here), https://neurophotonics.ca**
 
 ## Web Content Management Systems (WCMS)
-the easiest way to go like that wiki I guess, and the wiki way in general :) "MonPortail" @ ULaval en est probablement un aussi pour les pages de cours entre autres TYPO3 autrefois, but eurk. Drupal? but PHP based Wix? <a href="https://wagtail.io/about-wagtail/">Wagtail</a> based on the Django framework written in Python :)
+the easiest way to go like that wiki I guess, and the wiki way in general :) "MonPortail" @ ULaval en est probablement un aussi pour les pages de cours entre autres TYPO3 autrefois, but eurk. Drupal? but PHP based Wix? <a href="https://wagtail.io/about-wagtail/">Wagtail</a> based on the <a href="https://www.djangoproject.com/">Django</a> framework written in Python :)
 
 ## Online book publishing
 ePub3 format
