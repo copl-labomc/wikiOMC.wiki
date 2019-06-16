@@ -1,4 +1,4 @@
-**Requirements: LaTeX support, Markdown & .rst support, raw HTML can be sent straight through, AirTable integration
+**Requirements: LaTeX support, Markdown & .rst support, raw HTML can be sent straight through, AirTable integration**
 
 ## Documentation Generator
 - ...link to Sphinx, I think it’s going to eventually win to make the Wiki given the lack of folding side-bar bullets and lack of indexing by google, especially if I can sync modification with this Wiki here with Integromat or other integration, as this input interface is very user-friendly :) See readthedocs.io for nice wiki-style format examples done with Sphinx. 
