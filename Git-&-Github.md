@@ -7,5 +7,5 @@
 - <a href="https://git-scm.com/doc/ext">and much more</a> !
 
 ## Tips & Tricks
-- <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github 😺
+- <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github website 😺
 - <a href="https://help.github.com/en/articles/searching-wikis">Search shortcuts</a>
