@@ -14,6 +14,7 @@
 - Optics
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fibres">Optical Fibres</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Microresonators">Microresonators</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc-Optics">Misc Optics</a>
 - Electronics & Processing
     - *Here will eventually be Charles' pages on balanced detection & processing pitfalls*
 - Scientific Writing
@@ -29,4 +30,4 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Python-Resources">Python Resources</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Site-Generation">Web Site Generation</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/API-Resources">API Resources</a>
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc">Misc</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc-Compy">Misc Compy</a>
