@@ -1,7 +1,0 @@
-Temporary Dev Notes
--------------------
-*I'm disappointed by the github search capabilities of this wiki 👎 
-Even using advices from* https://help.github.com/en/articles/searching-wikis *for the Github search box is not that helpful. There is another search box just below "Pages" on the right, but it seems to search only page titles...* **sigh**
-*It looks like Github does not allow Google to index most of it's site, so we cannot use shortcuts in browser search box such as "keyword site:https//...", neither any of* https://support.google.com/websearch/answer/2466433?hl=en or https://www.lifewire.com/advanced-google-search-3482174 arg :(
-
-*finding a middle ground between markdown and rst: the latter should support simple LaTeX, but it may depend on the compiling/rendering software*
