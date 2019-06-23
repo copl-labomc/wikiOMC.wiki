@@ -9,3 +9,6 @@
 ## Tips & Tricks
 - <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github website 😺
 - <a href="https://help.github.com/en/articles/searching-wikis">Search shortcuts</a>
+- <a href="https://atom.io/">Atom</a> text editor with GitHub package
+- <a href="https://workingcopyapp.com/">Working Copy</a> Git client on iOS
+- <a href="https://www.maketecheasier.com/best-graphical-git-clients-mac/">maketecheasier's review</a> of Git clients when the command line doesn't suffice!
