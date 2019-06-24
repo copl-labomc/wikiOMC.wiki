@@ -29,5 +29,5 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Markup-Cheatsheet">Web Markup Cheatsheet</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Python-Resources">Python Resources</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Web-Site-Generation">Web Site Generation</a>
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/API-Resources">API Resources</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/API-&-Webhooks">API & Webhooks</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc-Compy">Misc Compy</a>
