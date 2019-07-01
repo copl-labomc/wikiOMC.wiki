@@ -8,4 +8,6 @@ _here be a link to Olivier-Michel's demo video :)_
 
 ## GitHub
 
+## Slack
+
 ## Zotero
