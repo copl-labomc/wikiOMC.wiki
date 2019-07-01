@@ -2,6 +2,7 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Guide-de-s%C3%A9curit%C3%A9-en-laboratoire">Guide de sécurité en laboratoire</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/R%C3%A8gles-de-s%C3%A9curit%C3%A9-et-de-partage-des-ressources-mat%C3%A9rielles">Règles de sécurité et de partage des ressources matérielles</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Security-and-Shared-Material-Resources-Rules">Security and Shared Material Resources Rules</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Software-Setup">Software setup</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Shopping">Shopping</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/QD-&-NC-suppliers"> QD & NC suppliers</a>
 - Materials & Chemistry
