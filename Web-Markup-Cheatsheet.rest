@@ -10,12 +10,12 @@ Markdown, reStructuredText \& HTML Cheat Sheet :
 +--------------+--------------+---------------------------------------+---------------------------------------+
 | Style        | Language     | Code                                  | Demo                                  |
 +==============+==============+=======================================+=======================================+
-| Headers      | Md \& rTS    | | Section Title¶                      | | Section Title                       |
+| Headers      | md \& rST    | | Section Title¶                      | | Section Title                       |
 |              | Combined     | | =============¶                      | | ================                    |
 |              |              | | Subsection Subtitle¶                | | Subsection Subtitle                 |
 |              |              | | -------------------¶                | | -------------------                 |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Lists        | Md \& rTS    | | \*•Sizes¶                           | * Sizes                               |
+| Lists        | md \& rST    | | \*•Sizes¶                           | * Sizes                               |
 |              |              | | \*•Shapes¶                          | * Shapes                              |
 |              |              | | \*•Colours¶                         | * Colours                             |
 |              |              | | ⇥\*•Blue¶                           |     * Blue                            |
@@ -29,19 +29,19 @@ Markdown, reStructuredText \& HTML Cheat Sheet :
 |              |              | | ⇥1.•Alpha¶                          |     1. Alpha                          |
 |              |              | | ⇥2.•Bravo¶                          |     2. Bravo                          |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Emphasis     | Md \& rTS    | \*Emphasis\*                          | *Emphasis*                            |
+| Emphasis     | md \& rST    | \*Emphasis\*                          | *Emphasis*                            |
 |              |              +---------------------------------------+---------------------------------------+
 |              |              | \*\*Strong\*\*                        | **Strong**                            |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Blockquotes  | Md \& rTS    | | •>•Lorem ipsum¶                     | > Lorem ipsum                         |
+| Blockquotes  | md \& rST    | | •>•Lorem ipsum¶                     | > Lorem ipsum                         |
 |              | Combined     | | •dolor sit amet                     |   dolor sit amet                      |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Inline Code  | Md \& rTS    | \`\`echo \`uname -a`\`\`\             | ``echo `uname -a```                   |
+| Inline Code  | md \& rST    | \`\`echo \`uname -a`\`\`\             | ``echo `uname -a```                   |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Code Blocks  | Md \& rTS    | | Normal text ::¶                     | Normal text ::                        |
+| Code Blocks  | md \& rST    | | Normal text ::¶                     | Normal text ::                        |
 |              | Combined     | | ⇥ #include <stdio.h>                |     #include <stdio.h>                |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Horizontal   | rTS          | | ¶                                   | |                                     |
+| Horizontal   | rST          | | ¶                                   | |                                     |
 | Rules        |              | | ----                                | | ----                                |
 |              |              | | ¶                                   | |                                     |
 |              |              +---------------------------------------+---------------------------------------+
@@ -53,7 +53,7 @@ Markdown, reStructuredText \& HTML Cheat Sheet :
 |              |              | | ____                                | | ____                                |
 |              |              | | ¶                                   | |                                     |
 +--------------+--------------+---------------------------------------+---------------------------------------+
-| Escapable    | Md \& rTS    | | \\ \\ Backslash                     | | \\ Backslash                        |
+| Escapable    | md \& rST    | | \\ \\ Backslash                     | | \\ Backslash                        |
 | Characters   |              +---------------------------------------+---------------------------------------+
 |              |              | | \\ \` Backtick                      | | \` Backtick                         |
 |              |              +---------------------------------------+---------------------------------------+
