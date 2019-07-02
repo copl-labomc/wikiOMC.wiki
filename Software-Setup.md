@@ -8,6 +8,10 @@ _here be a link to Olivier-Michel's demo video :)_
 
 ## GitHub
 
+## Integromat
+
+## Python vs Matlab & what to do with LabVIEW! 
+
 ## Slack
 
 ## Zotero
