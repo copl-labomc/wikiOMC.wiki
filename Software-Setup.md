@@ -1,7 +1,8 @@
 ## Airtable
-* 1
+*1.* Open Airtable
+*2.* Open the Nanomaterials Basis
+*3.*
 
-* 2
 [![Airtable Barcode Scan Tutorial](https://drive.google.com/file/d/14mZzBnHvBGOzfa9nQ3DUqHy1EkOba3OV/view)](https://drive.google.com/file/d/12ala9wAEtmKjHc-Ih_mVANiIIVybRCjn/view)
 
 ## COPL server
