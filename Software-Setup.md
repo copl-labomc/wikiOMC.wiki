@@ -1,6 +1,6 @@
 ## Airtable
 
-[![Watch the video](https://drive.google.com/file/d/14mZzBnHvBGOzfa9nQ3DUqHy1EkOba3OV/view)](https://youtu.be/T-D1KVIuvjA)
+[![Airtable Barcode Scan Tutorial](https://drive.google.com/file/d/14mZzBnHvBGOzfa9nQ3DUqHy1EkOba3OV/view)](https://drive.google.com/file/d/12ala9wAEtmKjHc-Ih_mVANiIIVybRCjn/view)
 
 ## COPL server
 
