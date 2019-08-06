@@ -1,10 +1,14 @@
-# Synthesis and Characterization Laboratories
+## Training
+- All safety training must first be completed BEFORE working in the 
+- Operating 
 
+## Dress Code
+- Lab coats, gloves
+- Do NOT leave exposed skin: wearing open shoes, high heels, skirts and short pants is prohibited.
 
 ## General Security Rules:
 * Anyone working in the laboratory with chemical products must first complete the WHMIS safety training
 * At all times in the laboratory, wear gloves, a lab coat and protective eyewear, as well as long pants, socks and closed sturdy shoes. On the contrary, avoid gloves and lab coats outside the lab (unless warranted by an exceptional situation for your own safety), take them off to avoid touching doors also used without protective gear.
-* Wearing open shoes, high heels, skirts and short pants are prohibited.
 * Long hair should always be tied up.
 * Wash your hands as you leave the laboratory.
 * Do not bring any food or beverage into the laboratory.
