@@ -1,7 +1,7 @@
 **Requirements: LaTeX support, Markdown & .rst support, raw HTML can be sent straight through, AirTable integration**
 
 ## Documentation Generator
-- <a href="http://www.sphinx-doc.org/en/master/#">http://www.sphinx-doc.org/en/master/#>http://www.sphinx-doc.org/en/master/#</a> I think it’s going to eventually win to make the Wiki given I'm disappointed by the github search capabilities here 👎and the lack of folding side-bar bullets as well as indexing by Google. Hopefully, I can sync modification with this Wiki here with Integromat or other integration, as this input interface is very user-friendly :) See readthedocs.io for nice wiki-style format examples done with Sphinx. 
+- <a href="http://www.sphinx-doc.org/en/master/#">http://www.sphinx-doc.org/en/master/#</a> I think it’s going to eventually win to make the Wiki given I'm disappointed by the github search capabilities here 👎and the lack of folding side-bar bullets as well as indexing by Google. Hopefully, I can sync modification with this Wiki here with Integromat or other integration, as this input interface is very user-friendly :) See readthedocs.io for nice wiki-style format examples done with Sphinx. 
 - <a href="https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension">https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#todo-extension</a> a reStructuredText & Sphinx cheatsheet
 
 **see nice examples of Web sites from Simon Verret, Antoine Allard, Jean-Michel Ménard, Daniel Côté (dcclab), Oleksandr Voznyy(great inspiration for content too here), https://neurophotonics.ca**
