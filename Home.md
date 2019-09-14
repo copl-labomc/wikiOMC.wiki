@@ -2,5 +2,5 @@
 - Video synthesis
 - logo
 - safety
-- links for software training used by group
+- links for software for labOMC group with extra instructions as needed, refer to Slack pinned posts
 - links to main sections in the SideBar?
