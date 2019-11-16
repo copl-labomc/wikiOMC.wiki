@@ -1,12 +1,12 @@
 Voici les éléments de mise en forme à respecter exhaustivement avant de m’envoyer un document dit en phase finale vers la soumission. (Il y a quelques éléments de contenu entremêlés pour l’instant en attendant la création de la page *Modus Operandi*.) Il va de soi que les consignes de la maison d’édition ou de l’université assurant la publication de votre document doivent aussi être respectées; en cas de contradiction, ce sont leurs règles qui l’emportent. Ces efforts de rigueur se traduiront par une diminution du temps de révision de votre texte, tout le monde y gagne!
 
 - L'affiliation d’auteur à notre laboratoire se présente exactement ainsi:
-    - Centre d’Optique, Photonique et Laser (COPL), Département de Physique, de Génie Physique et d’Optique, Université Laval, Québec G1V 0A6, Canada
+    - Centre d’optique, photonique et laser (COPL), Département de physique, de génie physique et d’optique, Université Laval, Québec G1V 0A6, Canada
 
 - Les affiliations de quelques co-auteurs plus fréquents - *À CONFIRMER AVEC EUX À CHAQUE FOIS SVP!*
-    - Département de physique, de génie physique et d’optique et Centre de recherche sur le cancer, Université Laval, Québec G1V 0A6, Canada
+    - Département de physique, de génie physique et d’optique, Centre de recherche sur le cancer, Université Laval, Québec G1V 0A6, Canada
     - Centre de recherche du CHU de Québec – Université Laval, CHU de Québec, Québec G1R 2J6, Canada
-    - Chaire d’excellence en recherche du Canada (CERC) sur l’innovation en photonique et Centre d’Optique, Photonique et Laser (COPL), Université Laval, Québec G1V 0A6, Canada
+    - Chaire d’excellence en recherche du Canada (CERC) sur l’innovation en photonique, Centre d’Optique, Photonique et Laser (COPL), Université Laval, Québec G1V 0A6, Canada
 
 - Les coordonnées de contact, n'oubliez pas d'inclure ``orcid`` lorsque possible
     - Claudine Allen
