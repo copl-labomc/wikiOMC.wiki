@@ -14,3 +14,8 @@ English dictionnary <http://dictionary.reference.com/>
 Thesaurus <http://thesaurus.com/>
 (The last two start to be too overloaded in ads for my taste *sigh*.)
 ...sans oublier ce cher Wikipédia!
+
+CONCERNANT LA BIBLIOGRAPHIE
+Biblatex cheatsheet <http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf>
+Trouver le moyen d'intégrer les styles bibliographiques .csl Zotero <https://citationstyles.org/> pour appliquer dans LaTeX-Overleaf. Le package permettant de créer des fichier .bst pourrait aider: <https://ctan.org/pkg/custom-bib>.
+Packages pour aider avec les styles bibliographiques des journaux en chimie: bibtex <https://ctan.org/pkg/chembst>, biblatex <https://ctan.org/pkg/biblatex-chem> and search the CTAN archive for other journals as needed.
