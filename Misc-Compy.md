@@ -1,10 +1,13 @@
-## Advanced Google Search Tips
-- shortcuts in any Google search box such as `keyword site:https//...` to restrict the search to a specific website
+## Advanced Google Search Tips ##
+- Shortcuts in any Google search box such as `keyword site:https//...` to restrict the search to a specific website
 - <a href="https://support.google.com/websearch/answer/2466433?hl=en">https://support.google.com/websearch/answer/2466433?hl=en</a>
 - <a href="https://www.lifewire.com/advanced-google-search-3482174">https://www.lifewire.com/advanced-google-search-3482174</a>
 
-## Databases & Object-Oriented (OO) Programming
+## Bash and the Unix Shell ##
+- <a href="http://swcarpentry.github.io/shell-novice/">Lesson</a> prepared by <a href="https://software-carpentry.org/">Software Carpentry</a>
+
+## Databases & Object-Oriented (OO) Programming ##
 - <a href="https://developers.google.com/edu/c++/next-steps#database-project">Database project</a> within Google's C++ Class
 
-## C++
+## C++ ##
 - <a href="https://developers.google.com/edu/c++/">Google's C++ Class</a>
