@@ -12,7 +12,7 @@ Learning Git, along with navigating GitHub, using the resources below is one of 
 - <a href="https://git-scm.com/doc/ext">and much more</a> !
 
 ## Tips & Tricks ##
-- <a href="http://justinhileman.info/article/git-pretty/full/">Cleaning up a git mess</a>, preferably before making a pull request
+- <a href="http://justinhileman.info/article/git-pretty/full/">Cleaning up a git mess</a>, preferably before making a pull request!
 - <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github website 😺
 - <a href="https://help.github.com/en/articles/searching-wikis">Shortcuts for searching</a> in the GitHub box
 - <a href="https://atom.io/">Atom</a> text editor with GitHub package
