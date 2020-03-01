@@ -2,15 +2,19 @@ A great satisfaction and challenge of academic research is perpetually training 
 
 Learning Git, along with navigating GitHub, using the resources below is one of the first tasks to contribute to our research laboratory by improving and increasing the <a href="https://github.com/copl-labomc">repositories</a>. Feel free to reorder and/or star ⭐️ to sort in order of helpfulness.
 
-## Getting Started & Help
+## Getting Started & Help ##
 - <a href="https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/">GitHub For Beginners</a> on <a href="https://readwrite.com/">readwrite</a>
+- <a href="http://swcarpentry.github.io/git-novice/">Lesson</a> by Software Carpentry
 - <a href="https://guides.github.com/">GitHub guides</a>
-- <a href="https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf">Cheatsheet</a>
+- <a href="https://learngitbranching.js.org/">Illustrated tutorial</a> with online exercises in the browser ⭐️
+- <a href="https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf">Cheatsheet</a> ⭐️
+- GitHub <a href="https://help.github.com/en">help</a> and <a href="https://help.github.com/en/github">documentation</a>
 - <a href="https://git-scm.com/doc/ext">and much more</a> !
 
-## Tips & Tricks
+## Tips & Tricks ##
+- <a href="http://justinhileman.info/article/git-pretty/full/">Cleaning up a git mess</a>, preferably before making a pull request
 - <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github website 😺
-- <a href="https://help.github.com/en/articles/searching-wikis">Search shortcuts</a> on GitHub
+- <a href="https://help.github.com/en/articles/searching-wikis">Shortcuts for searching</a> in the GitHub box
 - <a href="https://atom.io/">Atom</a> text editor with GitHub package
 - <a href="https://workingcopyapp.com/">Working Copy</a> Git client on iOS
 - <a href="https://www.maketecheasier.com/best-graphical-git-clients-mac/">maketecheasier's review</a> of Git clients when the command line doesn't suffice!
