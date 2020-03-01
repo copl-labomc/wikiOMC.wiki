@@ -1,4 +1,6 @@
-*... a little blurb about <a href="https://git-scm.com/video/what-is-version-control">version control</a> and my suffering lack of continuity and useless re-coding in the lab. Feel free to add and move the ones you find most useful at the top of the list...*
+A great satisfaction and challenge of academic research is perpetually training new engineers and scientists. Advancing overall knowledge in labOMC is thus dependent on the communication from one generation of students to the next, especially regarding computer programs. Huge amounts of time can be lost in useless duplicate coding or trying to understand confusing and poorly documented code, so our <a href="https://github.com/copl-labomc">common repositories</a> with <a href="https://git-scm.com/video/what-is-version-control">version control</a> and <a href="https://guides.github.com/features/wikis/">documentation</a> are vital to your work. 
+
+Learning Git, along with navigating GitHub, using the resources below is one of the first tasks to contribute to our research laboratory by improving and increasing the <a href="https://github.com/copl-labomc">repositories</a>. Feel free to reorder and/or star ⭐️ to sort in order of helpfulness.
 
 ## Getting Started & Help
 - <a href="https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/">GitHub For Beginners</a> on <a href="https://readwrite.com/">readwrite</a>
@@ -8,7 +10,7 @@
 
 ## Tips & Tricks
 - <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github website 😺
-- <a href="https://help.github.com/en/articles/searching-wikis">Search shortcuts</a>
+- <a href="https://help.github.com/en/articles/searching-wikis">Search shortcuts</a> on GitHub
 - <a href="https://atom.io/">Atom</a> text editor with GitHub package
 - <a href="https://workingcopyapp.com/">Working Copy</a> Git client on iOS
 - <a href="https://www.maketecheasier.com/best-graphical-git-clients-mac/">maketecheasier's review</a> of Git clients when the command line doesn't suffice!
