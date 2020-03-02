@@ -129,7 +129,7 @@ Markdown, reStructuredText \& HTML Cheat Sheet :
 > Markdown
 
 - <a href="https://guides.github.com/features/mastering-markdown/">https://guides.github.com/features/mastering-markdown/</a> the Github guide on ``Markdown`` thus following ``GFM`` and its companion about proper <a href="https://guides.github.com/features/wikis/">project documentation</a>
-- <a href=""></a>main ``GFM`` documentation
+- <a href="https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax"></a>main documentation to write and format on GitHub with ``GFM``, following its <a href="https://github.github.com/gfm/">spec</a>
 - <a href="https://commonmark.org/help/">https://commonmark.org/help/</a>cheatsheet and tutorial for the <a href="https://spec.commonmark.org/0.29/">CommonMark specification</a> on which ``GFM`` is based
 
 > HTML & Web Development
