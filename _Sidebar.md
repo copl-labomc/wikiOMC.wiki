@@ -17,9 +17,9 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Microresonators">Microresonators</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc-Optics">Misc Optics</a>
 - Electronics & Processing
-    - *Here will eventually be Charles' pages on balanced detection & processing pitfalls*
+    - _Here will eventually be Charles' pages on balanced detection & processing pitfalls_
 - Scientific Writing
-    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">*Modus Operandi*</a>
+    - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">_Modus Operandi_</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Allen-Edition-Guide">Allen Edition Guide</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Word-Processing">Word Processing</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Reference-Management">Reference Management</a>
