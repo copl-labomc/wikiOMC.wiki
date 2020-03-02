@@ -1,0 +1,6 @@
+- MathWorks' <a href="https://www.mathworks.com/academia.html?s_tid=gn_acad#learn-basics">academia pages</a>
+- <a href="http://swcarpentry.github.io/matlab-novice-inflammation/">Lesson</a> to learn programming in MATLAB by <a href="https://software-carpentry.org/">Software Carpentry</a>
+- <a href="https://plot.ly/matlab/">Plotly graphing library</a> and its <a href="https://images.plot.ly/plotly-documentation/images/matlab_cheat_sheet.pdf">cheatsheet</a>
+- <a href="https://chart-studio.plot.ly/create">Chart Studio</a> online graphical user interface for Plotly and <a href="https://plot.ly/feed/">examples from users</a>, where you can download the <a href="https://help.plot.ly/viewplot/">MATLAB code for the graph</a> (or JSON, Python, R etc.)!
+- <a href="https://www.mathworks.com/matlabcentral/?s_tid=gn_mlc">MATLAB Central</a> open exchange user community
+- <a href="https://www.mathworks.com/support.html?s_tid=gn_supp"> MATLAB help resources</a>
