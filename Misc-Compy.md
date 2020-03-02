@@ -8,6 +8,7 @@
 
 ## Project Jupyter ##
 - <a href="https://jupyter.org/">Project Jupyter</a> is developing open-source software and services for interactive computing across dozens of programming languages
+- <a href="https://jupyter.readthedocs.io/en/latest/">Jupyter documentation</a>
 - <a href="https://jupyterlab.readthedocs.io/en/stable/#">JupyterLab</a> is its web-based user interface 
 
 ## Databases & Object-Oriented (OO) Programming ##
