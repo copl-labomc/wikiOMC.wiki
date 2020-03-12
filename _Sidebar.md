@@ -18,6 +18,8 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc-Optics">Misc Optics</a>
 - Electronics & Processing
     - _Here will eventually be Charles' pages on balanced detection & processing pitfalls_
+- Maths
+    - <a href="https://github.com/copl-labomc/wikiOMC/wiki/Mathematical-Resources">Misc Maths</a>
 - Scientific Writing
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">_Modus Operandi_</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Allen-Edition-Guide">Allen Edition Guide</a>
