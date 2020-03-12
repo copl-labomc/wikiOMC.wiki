@@ -1,3 +1,4 @@
 - <a href="https://proofwiki.org/wiki/Main_Page">ProofWiki</a>
+- <a href="https://www.3blue1brown.com/">3blue1brown</a>
 - <a href="https://mathworld.wolfram.com/">Wolfram MathWorld</a>
 - <a href="http://eqworld.ipmnet.ru/index.htm">The World of Mathematical Equations</a>
