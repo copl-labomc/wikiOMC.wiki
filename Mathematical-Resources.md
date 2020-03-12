@@ -1,0 +1,3 @@
+- <a href="https://proofwiki.org/wiki/Main_Page">ProofWiki</a>
+- <a href="https://mathworld.wolfram.com/">Wolfram MathWorld</a>
+- <a href="http://eqworld.ipmnet.ru/index.htm">The World of Mathematical Equations</a>
