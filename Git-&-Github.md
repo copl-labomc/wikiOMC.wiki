@@ -5,6 +5,7 @@ Learning Git, along with navigating GitHub, using the resources below is one of 
 ## Getting Started & Help ##
 - <a href="https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/">GitHub For Beginners</a> on <a href="https://readwrite.com/">readwrite</a>
 - <a href="http://swcarpentry.github.io/git-novice/">Lesson</a> on version control with Git by <a href="https://software-carpentry.org/">Software Carpentry</a>
+- <a href="https://codesource.io/learn-git-github-and-opensource-course/">Learn Git, Github, and Opensource</a> course by <a href="https://codesource.io/">CodeSource</a>
 - GitHub <a href="https://guides.github.com/">guides</a>
 - <a href="https://learngitbranching.js.org/">Git illustrated tutorial</a> with online exercises in the browser ⭐️
 - <a href="https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf">Cheatsheet</a> ⭐️
