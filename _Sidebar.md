@@ -16,9 +16,10 @@
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Optical-Fibres">Optical Fibres</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Microresonators">Microresonators</a>
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Misc-Optics">Misc Optics</a>
-- Electronics & Processing
+- Electronics, Data Acquisition & Processing
     - _Here will eventually be Charles' pages on balanced detection & processing pitfalls_
-- Maths
+- Maths & Computer Simulation
+    - <a href=""></a>
     - <a href="https://github.com/copl-labomc/wikiOMC/wiki/Mathematical-Resources">Misc Maths</a>
 - Scientific Writing
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">_Modus Operandi_</a>
