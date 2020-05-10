@@ -19,7 +19,7 @@
 - Electronics, Data Acquisition & Processing
     - _Here will eventually be Charles' pages on balanced detection & processing pitfalls_
 - Maths & Computer Simulation
-    - <a href=""></a>
+    - <a href="https://github.com/copl-labomc/wikiOMC/wiki/Condensed-Matter-Simulations">Condensed Matter Simulations</a>
     - <a href="https://github.com/copl-labomc/wikiOMC/wiki/Mathematical-Resources">Misc Maths</a>
 - Scientific Writing
     - <a href="https://github.com/copl-labomc/WikiOMC/wiki/Modus-Operandi">_Modus Operandi_</a>
