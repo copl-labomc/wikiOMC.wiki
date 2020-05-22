@@ -4,8 +4,23 @@ List of <a href="https://en.wikipedia.org/wiki/List_of_quantum_chemistry_and_sol
 
 ... Link to eventual forked repositories (though I'd like to stay linked tp the original) in main COPL-labOMC organisation...
 
-- <a href="http://espressomd.org/wordpress/">ESPResSo</a>: Molecular dynamics many-particle simulations of coarse-grained atomistic or bead-spring models, <a href="https://github.com/espressomd">GitHub repository</a>, <a href="http://espressomd.org/html/doc/">documentation</a>
+- <a href="http://espressomd.org/wordpress/">ESPResSo</a>: Molecular dynamics many-particle simulations of coarse-grained atomistic or bead-spring models, C++ core & Python interface, <a href="https://github.com/espressomd">GitHub repository</a>, <a href="http://espressomd.org/html/doc/">documentation</a>, liste de <a href="https://github.com/espressomd/espresso/tree/python/doc/tutorials">tutoriels</a>
 
 - <a href="http://www.quantum-espresso.org/">Quantum ESPRESSO</a>: Electronic-structure calculations and materials modeling at the nanoscale. It is based on density-functional theory, plane waves, and pseudopotentials, <a href="https://github.com/QEF/q-e">GitHub repository</a>
+
 - <a href="https://dalcorso.github.io/thermo_pw/">Thermo_pw</a>: Fortran drivers for the parallel and/or automatic computation of materials properties using Quantum ESPRESSO routines as the underlying engine, <a href="https://github.com/dalcorso/thermo_pw">GitHub repository</a>
+
 - <a href="https://www.msg.chem.iastate.edu/gamess/index.html">GAMESS</a>: General Atomic and Molecular Electronic Structure System is a general ab initio quantum chemistry package, <a href="https://github.com/gms-bbg">GitHub organisation</a>
+
+- <a href="https://www.scm.com/">Amsterdam Modeling Suite</a>: Plusieurs produits : 
+* ADF : Powerful molecular DFT to understand chemistry ; 
+* BAND : Periodic DFT for nanotubes, surfaces, and bulk ;
+* DFTB : Fast approximate DFT for molecules, 1D, 2D and 3D ;
+* MOPAC : Fast semi-empirical with integrated GUI ;
+* ReaxFF : Reactive MD with GUI and analysis tools ;
+* COSMO-RS : Fluid thermodynamics from quantum mechanics ;
+(plus intéressé par DFTB, ReaxFF et COSMO-RS, puisqu'ils sont appliqués pour des dimensions moléculaires (voir images)) (quote reçue pour 2 ans : 5800$USD), ![SCMScale](https://www.scm.com/wp-content/uploads/ReaxProMultiScaleReactorModeling-500x307.png) ![SCMScale2](https://www.scm.com/wp-content/uploads/AMS-overview-small-500x577.png)
+
+- <a href="https://admiring-tesla-08529a.netlify.app/#body">Psi4</a>: Hartree–Fock method, Density functional theory, Møller–Plesset perturbation theory, Coupled cluster, CASSCF, multireference configuration interaction methods, symmetry-adapted perturbation theory, C++ core & Python interface, <a href="https://github.com/psi4/psi4/">GitHub organisation</a>, <a href="http://psicode.org/psi4manual/master/index.html">documentation</a>, liste de <a href="http://psicode.org/psi4manual/master/index_tutorials.html">tutoriels</a>
+
+- <a href="https://www.synopsys.com/silicon/quantumatk.html">QuantumATK</a>: atomic-scale modeling and simulation of nanosystems, commercial (need to request a quote)
