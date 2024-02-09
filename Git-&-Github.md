@@ -9,7 +9,7 @@ Learning Git, along with navigating GitHub, using the resources below is one of 
 - GitHub <a href="https://guides.github.com/">guides</a>
 - <a href="https://learngitbranching.js.org/">Git illustrated tutorial</a> with online exercises in the browser ⭐️
 - <a href="https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf">Cheatsheet</a> ⭐️
-- <a href=“https://ndpsoftware.com/git-cheatsheet.html#loc=index;”>Illustrated cheatsheet</a>
+- <a href=“https://ndpsoftware.com/git-cheatsheet.html#loc=index”>Illustrated cheatsheet</a> ⭐️
 - GitHub <a href="https://help.github.com/en">help</a> and <a href="https://help.github.com/en/github">documentation</a>
 - <a href="https://git-scm.com/videos">Videos</a> on the official Git website
 - <a href="https://git-scm.com/doc/ext">and much more</a> !
@@ -21,6 +21,7 @@ Learning Git, along with navigating GitHub, using the resources below is one of 
 - <a href="https://www.maketecheasier.com/best-graphical-git-clients-mac/">maketecheasier's review</a> of Git clients
 
 ## Tips & Tricks ##
+- <a href="https://dev.to/shinjithdev/git-good-best-practices-for-branch-naming-and-commit-messages-oj4”>Best Practices</a> for Branch Naming and Commit Messages
 - <a href="http://justinhileman.info/article/git-pretty/full/">Cleaning up a git mess</a>, preferably before making a pull request!
 - <a href="https://blogs.mathworks.com/community/2014/10/20/matlab-and-git/">MATLAB & Git</a>
 - <a href="https://about.sourcegraph.com/blog/file-tree-navigation-on-github-yes-please">Google Chrome Extension</a> to get file tree navigation on Github website 😺
