@@ -9,6 +9,7 @@ Learning Git, along with navigating GitHub, using the resources below is one of 
 - GitHub <a href="https://guides.github.com/">guides</a>
 - <a href="https://learngitbranching.js.org/">Git illustrated tutorial</a> with online exercises in the browser ⭐️
 - <a href="https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf">Cheatsheet</a> ⭐️
+- <a href=“https://ndpsoftware.com/git-cheatsheet.html#loc=index;”>Illustrated cheatsheet</a>
 - GitHub <a href="https://help.github.com/en">help</a> and <a href="https://help.github.com/en/github">documentation</a>
 - <a href="https://git-scm.com/videos">Videos</a> on the official Git website
 - <a href="https://git-scm.com/doc/ext">and much more</a> !
@@ -16,7 +17,6 @@ Learning Git, along with navigating GitHub, using the resources below is one of 
 ## Software ##
 <a href="https://git-scm.com/book/en/v2/Getting-Started-Installing-Git">A minimal Git installation</a> works from the command line, but it is easier to start from a graphical user interface. Here are a few options:
 - <a href="https://desktop.github.com/">GitHub Desktop</a>
-- <a href="https://atom.io/">Atom</a> text editor with integrated version control and GitHub synchronisation
 - <a href="https://workingcopyapp.com/">Working Copy</a> Git client on iOS
 - <a href="https://www.maketecheasier.com/best-graphical-git-clients-mac/">maketecheasier's review</a> of Git clients
 
